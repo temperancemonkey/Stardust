@@ -11,8 +11,6 @@ slider.addEventListener('input', (event) => {
 });
 
 
-
-
 const zoomSlider = document.getElementById('zoom-slider');
 const image = document.querySelector('.distortedtext img');
 
@@ -63,6 +61,17 @@ document.querySelectorAll('.index .work').forEach(p => {
 
 
 });
+
+// const totalPageWidth = document.documentElement.scrollWidth;
+// const totalPageHeight = document.documentElement.scrollHeight;
+
+// console.log(`Full Page: ${totalPageWidth}px x ${totalPageHeight}`);
+
+
+const totalDocumentPixels = document.documentElement.scrollWidth * document.documentElement.scrollHeight;
+const totalViewportPixels = window.innerWidth * window.innerHeight;
+
+console.log(`Full page: ${totalDocumentPixels}px x ${totalViewportPixels}`);
 
 
 
